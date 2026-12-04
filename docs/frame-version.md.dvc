@@ -1,0 +1,5 @@
+outs:
+- md5: 6125d3310236270d5e1945d66d410066
+  size: 2098
+  hash: md5
+  path: frame-version.md

@@ -1,0 +1,5 @@
+outs:
+- md5: 3099cea92f31a81d2ef6180e27f6fec2
+  size: 1555
+  hash: md5
+  path: stage-control.md
